@@ -64,13 +64,7 @@ Architecture Diagram<img width="1218" height="610" alt="architecture" src="https
 
 ---
 
-## 👥 Team: Radioheads
 
-| Name | Role | Hack2Skill ID / Reg ID |
-| :--- | :--- | :--- |
-| **Asik Kani** | Lead Architect | ASIKKANI |
-| **Kruthi GR** | Front-end  | Kruthi GR |
-| **Bharani dharan** | backend | bharani dharan.R |
 
 
 ---
